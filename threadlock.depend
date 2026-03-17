@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1773789287 source:c:\users\ceitelabinfo\documents\threadlock\main.cpp
+	<iostream>
+	<thread>
+	<mutex>
+
